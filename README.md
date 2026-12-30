@@ -2,7 +2,7 @@
 
 > 课程：工业互联网应用系统后端技术（开放性考试 / 课程设计）
 > 完成日期：2026 年 12 月 27 日
-> 代码仓库：`https://github.com/你的账号/library-management-system`（提交前请替换为真实仓库地址，并对教师/助教开放访问权限）
+> 代码仓库：<https://github.com/3014347953/library-management-system>（公开仓库，教师/助教可直接访问；如需协作权限可在 Settings → Collaborators 添加）
 > 现场演示脚本：[docs/演示脚本.md](docs/演示脚本.md)
 
 前后端分离的图书馆借阅管理系统。后端基于 **Spring Boot 3 + Spring Security + JWT + MyBatis-Plus + MySQL**，实现了完整的登录认证体系、基于角色的访问控制（RBAC，后端强制校验）、跨角色借阅状态流转、防水平越权、分页搜索与统一异常处理；前端为 **Vue 3 + Element Plus**，用于调用后端接口完成现场演示。
